@@ -1,1 +1,5 @@
-A sprawling structure built out over the ocean. Four levels: TrashWorld, Slums, Normal Middle-Class Land, and Utopia for Rich People.
+A sprawling structure built out over the ocean. Four levels: 
+- Utopia for Rich People
+- Normal Middle-Class Land
+- Slums
+- TrashWorld
