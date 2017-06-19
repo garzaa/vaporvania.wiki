@@ -8,6 +8,12 @@
 * NxxxxxS - Synthetic Corporation
 * Kodak Cameo - Riviera
 * Oneohtrix Point Never - Replica, R Plus Seven
-* Tim Hecker, Andy Stott, Aphex Twin, Four Tet (Rounds), Forest Swords, other ambient/trance artists
+other ambient/trance artists
+* Tim Hecker
+* Andy Stott
+* Aphex Twin
+* Four Tet - Rounds
+* Forest Swords
+* Laurel Halo
 * Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
 * Leitmotifs? (a la Undertale)
