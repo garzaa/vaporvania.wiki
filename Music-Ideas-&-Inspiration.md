@@ -12,7 +12,6 @@
 * Kodak Cameo - Riviera
 * The Depreciation Guild - In Her Gentle Jaws
 * Oneohtrix Point Never - Replica, R Plus Seven
-other ambient/trance artists
 * Blank Banshee - MEGA
 * Hotline Miami OST
 * Boards of Canada - Music Has The Right to Children
