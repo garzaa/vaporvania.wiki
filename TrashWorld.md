@@ -22,3 +22,6 @@ Trash City Outskirts
 - Dripping water and puddles
 - Small campfires
 - Geothermal vents and weird creatures to strengthen the deep-sea imagery
+
+### Sound
+- Creaking of structures under pressure
