@@ -16,5 +16,7 @@ other ambient/trance artists
 * Gas - Pop
 * Forest Swords
 * Laurel Halo
+* Dave Bixby - Ode to Quetzalcoatl
+* Have a Nice Life - Deathconsciousness
 * Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
 * Leitmotifs? (a la Undertale)
