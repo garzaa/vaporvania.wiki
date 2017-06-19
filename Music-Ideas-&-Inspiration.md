@@ -1,27 +1,27 @@
 (possible ways of organizing: genre, atmosphere, area in the game)
-* 2814 - Birth of a New Day
-* Flying Lotus - You're Dead
-* William Basinski - Watermusic II
-* S Olbricht - For Perfect Beings
-* The Telescopes - Third Wave
-* Deru - 1979
-* Disasterpeace - Hyper Light Drifter OST
-* Grouper - AIA: Alien Observer
-* MONKEY_sequence.19 - Substantial 12 Monkeys
-* NxxxxxS - Synthetic Corporation
-* Kodak Cameo - Riviera
-* The Depreciation Guild - In Her Gentle Jaws
-* Oneohtrix Point Never - Replica, R Plus Seven
-* Blank Banshee - MEGA
-* Hotline Miami OST
-* Boards of Canada - Music Has The Right to Children
-* Aphex Twin - Ambient Works
-* Four Tet - Rounds
-* Gas - Pop
-* Forest Swords - Dagger Paths
-* Laurel Halo - Quarantine
-* Dave Bixby - Ode to Quetzalcoatl
-* Have a Nice Life - Deathconsciousness
-* Clarence Clarity - No Now
+* 2814 - Birth of a New Day (vaporwave, ambient, city at nighttime)
+* Flying Lotus - You're Dead (electronic, hip hop, acid jazz)
+* William Basinski - Watermusic II (ambient, space-y)
+* The Telescopes - Third Wave (electronic, trip hop, post rock, gritty)
+* Deru - 1979 (ambient electronic)
+* Disasterpeace - Hyper Light Drifter OST (electronic, ambient, VG, dark tone)
+* Grouper - AIA: Alien Observer (ambient)
+* MONKEY_sequence.19 - Substantial 12 Monkeys (electronic, hip hop, a bit like Flying Lotus)
+* NxxxxxS - Synthetic Corporation (vaporwave, ambient, trap, airy)
+* Kodak Cameo - Riviera (vaporwave/future funk, glitzy)
+* The Depreciation Guild - In Her Gentle Jaws (chiptune, shoegaze)
+* Oneohtrix Point Never - Replica, R Plus Seven (electronic, ambient, vaporwave-y, hollow, computer-y)
+* Blank Banshee - MEGA (vaporwave, computer-y)
+* Hotline Miami OST (synthwave, VG, gritty)
+* Boards of Canada - Music Has The Right to Children (electronic, ambient)
+* Aphex Twin - Ambient Works (IDM)
+* S Olbricht - For Perfect Beings (IDM, electronic, ambient)
+* Four Tet - Rounds (electronic, a bit folk-y)
+* Gas - Pop (ambient)
+* Forest Swords - Dagger Paths (electronic, trip hop, tribal sounding)
+* Laurel Halo - Quarantine (ambient, electronic, space-y)
+* Dave Bixby - Ode to Quetzalcoatl (psych folk, dark, depressing)
+* Have a Nice Life - Deathconsciousness (post-punk, shoegaze-y, post-rock, dark, distant)
+* Clarence Clarity - No Now (experimental pop, bright and loud)
 * Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
 * Leitmotifs? (a la Undertale)
