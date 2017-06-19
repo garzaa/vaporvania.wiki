@@ -7,6 +7,6 @@
 * MONKEY_sequence.19 - Substantial 12 Monkeys
 * NxxxxxS - Synthetic Corporation
 * Kodak Cameo - Riviera
-* Tim Hecker, Andy Stott, Aphex Twin, other ambient/trance artists
+* Tim Hecker, Andy Stott, Aphex Twin, Four Tet, other ambient/trance artists
 * Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
 * Leitmotifs? (a la Undertale)
