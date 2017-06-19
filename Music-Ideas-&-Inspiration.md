@@ -5,4 +5,4 @@
 
 
 * Tim Hecker, Andy Stott, other ambient/trance artists
-* Electronic rendering of (modern) classical/folk music, e.g. Vaughan Williams
+* Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Reich
