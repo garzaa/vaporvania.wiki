@@ -13,6 +13,7 @@ other ambient/trance artists
 * Andy Stott
 * Aphex Twin
 * Four Tet - Rounds
+* Gas - Pop
 * Forest Swords
 * Laurel Halo
 * Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
