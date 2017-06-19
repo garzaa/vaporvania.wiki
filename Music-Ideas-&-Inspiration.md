@@ -15,7 +15,7 @@
 * Hotline Miami OST (synthwave, VG, gritty)
 * Boards of Canada - Music Has The Right to Children (electronic, ambient)
 * Aphex Twin - Ambient Works (IDM)
-* Floating Points - Elaenia (ambient, electronic)
+* Floating Points - Elaenia (IDM, ambient, electronic)
 * S Olbricht - For Perfect Beings (IDM, electronic, ambient)
 * Four Tet - Rounds (electronic, a bit folk-y)
 * Gas - Pop (ambient)
