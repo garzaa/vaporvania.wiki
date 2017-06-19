@@ -4,7 +4,7 @@ Here and there, a few vagrants and scavengers huddle around flaming trashcans an
 
 The protagonist wakes up in the Outpost, which is a small settled area (possibly with a cliff on one side) in the sea of darkness that is TrashWorld. There are rumors of a way to the next level off in the darkness, but aside from a few wanderers huddled around tiny campfires, people don't tend to venture very far from the Outpost.
 
-Areas:
+###  Areas
 * New Trash City
 * Your home
 * Residential area
@@ -15,3 +15,8 @@ Areas:
 
 
 Trash City Outskirts
+
+### Aesthetics
+- Stalactites
+- Massive, rusting foundations
+- Dripping water and puddles
