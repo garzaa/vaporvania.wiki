@@ -11,6 +11,7 @@
 other ambient/trance artists
 * Tim Hecker
 * Andy Stott
+* Blank Banshee - MEGA
 * Aphex Twin
 * Four Tet - Rounds
 * Gas - Pop
