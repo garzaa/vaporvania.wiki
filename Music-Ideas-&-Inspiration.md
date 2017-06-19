@@ -6,5 +6,5 @@
 * MONKEY_sequence.19 - Substantial 12 Monkeys
 * NxxxxxS - Synthetic Corporation
 * Tim Hecker, Andy Stott, other ambient/trance artists
-* Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Reich
+* Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich, Reich
 * Leitmotifs? (a la Undertale)
