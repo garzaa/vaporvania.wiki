@@ -1,5 +1,3 @@
-A member of the elite, cast down into **TrashWorld** by some to-be-determined force. 
+Has visions and dreams of living as a member of the elite. Believes they were cast down into **TrashWorld** by some to-be-determined force. 
 
-Carries the **Sword** that was related to the incident. 
-
-Their parents raised them to believe they were a member of the elite. It is their destiny to return to the world above.
+Carries the **Sword** that was related to the incident.
