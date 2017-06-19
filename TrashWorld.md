@@ -20,4 +20,5 @@ Trash City Outskirts
 - Stalactites
 - Massive, rusting foundations
 - Dripping water and puddles
-- small campfires
+- Small campfires
+- Geothermal vents and weird creatures to strengthen the deep-sea imagery
