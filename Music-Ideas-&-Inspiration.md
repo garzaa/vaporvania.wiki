@@ -23,6 +23,6 @@
 * Laurel Halo - Quarantine (ambient, electronic, space-y)
 * Dave Bixby - Ode to Quetzalcoatl (psych folk, dark; some folk singer in the lower levels)
 * Have a Nice Life - Deathconsciousness (post-punk, shoegaze-y, post-rock, dark; lower levels)
-* Clarence Clarity - No Now (experimental pop, electronic, funk, bright and loud; one of the upper levels)
+* Clarence Clarity - No Now (experimental pop, electronic, bright and loud; one of the upper levels)
 * Modern classical & electronic versions, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
 * Toby Fox - Undertale OST (use of leitmotifs)
