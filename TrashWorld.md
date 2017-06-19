@@ -1,3 +1,3 @@
-The lowest level of the City. It's below the slums, down where all the load-bearing pillars and ancient, rusted bolts reside. Dripping water and puddles fill the darkness. Some monsters could include phosphorescent, trap-based enemies.
+The lowest level of the City. It's below the slums, down where all the load-bearing pillars and ancient, massive bolts reside. Dripping water and puddles fill the darkness. Some enemies could include phosphorescent or trap-based monsters and hostile NPCs.
 
 Here and there, a few vagrants and scavengers huddle around flaming trashcans and campfires, some of them burned and deformed in a cartoonish sort of way. Maybe there's a larger Trash City hidden in the foundations of the world, filled with weird junk and strange characters.
