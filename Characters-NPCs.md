@@ -2,6 +2,8 @@ New Trash City:
 * Gadgeteer best friend
 * Shopkeeper
 * Village elder
+* Drug dealers
+
 
 Trash City Outskirts:
 * Exile
