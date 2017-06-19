@@ -1,4 +1,4 @@
-(maybe organize by area in the game?)
+(possible ways of organizing: genre, atmosphere, area in the game)
 * 2814 - Birth of a New Day
 * Flying Lotus - You're Dead
 * William Basinski - Watermusic II
