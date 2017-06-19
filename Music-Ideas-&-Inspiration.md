@@ -1,6 +1,6 @@
 (possible ways of organizing: genre, atmosphere, area in the game)
 * 2814 - Birth of a New Day (vaporwave, ambient, city at nighttime)
-* Flying Lotus - You're Dead (electronic, hip hop, acid jazz)
+* Flying Lotus - Cosmogramma, You're Dead (electronic, hip hop, acid jazz)
 * William Basinski - Watermusic II (ambient, space-y)
 * The Telescopes - Third Wave (electronic, trip hop, post rock, gritty)
 * Deru - 1979 (ambient electronic)
