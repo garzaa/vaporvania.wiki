@@ -2,6 +2,7 @@
 * 2814 - Birth of a New Day
 * Flying Lotus - You're Dead
 * William Basinski - Watermusic II
+* S Olbricht - For Perfect Beings
 * The Telescopes - Third Wave
 * Deru - 1979
 * Disasterpeace - Hyper Light Drifter OST
