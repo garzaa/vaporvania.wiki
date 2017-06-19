@@ -13,6 +13,7 @@
 * Oneohtrix Point Never - Replica, R Plus Seven
 other ambient/trance artists
 * Blank Banshee - MEGA
+* Hotline Miami OST
 * Boards of Canada - Music Has The Right to Children
 * Aphex Twin - Ambient Works
 * Four Tet - Rounds
