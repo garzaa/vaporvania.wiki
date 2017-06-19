@@ -10,7 +10,7 @@
 * NxxxxxS - Synthetic Corporation (vaporwave, ambient, trap, airy)
 * Kodak Cameo - Riviera (vaporwave/future funk, glitzy; definitely in one of the upper levels)
 * The Depreciation Guild - In Her Gentle Jaws (chiptune, shoegaze; one of the upper levels)
-* OPN - Replica, R Plus Seven (electronic, vaporwave-y, hollow, computer-y; one of the upper levels)
+* OPN - Replica, R Plus Seven (vaporwave-y, hollow, computer-y; one of the upper levels)
 * Blank Banshee - MEGA (vaporwave, computer-y; probably one of the upper levels)
 * Hotline Miami OST (synthwave, VG, gritty; probably slumworld)
 * Boards of Canada - Music Has The Right to Children (electronic, ambient)
@@ -21,7 +21,7 @@
 * Gas - Pop (ambient)
 * Forest Swords - Dagger Paths (electronic, trip hop, tribal; one of the lower levels)
 * Laurel Halo - Quarantine (ambient, electronic, space-y)
-* Dave Bixby - Ode to Quetzalcoatl (psych folk, dark, depressing; some folk singer in the lower levels)
+* Dave Bixby - Ode to Quetzalcoatl (psych folk, dark; some folk singer in the lower levels)
 * Have a Nice Life - Deathconsciousness (post-punk, shoegaze-y, post-rock, dark, distant; lower levels)
 * Clarence Clarity - No Now (experimental pop, electronic, funk, bright and loud; one of the upper levels)
 * Modern classical & electronic versions, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
