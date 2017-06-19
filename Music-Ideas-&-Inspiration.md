@@ -12,6 +12,7 @@ other ambient/trance artists
 * Tim Hecker
 * Andy Stott
 * Blank Banshee - MEGA
+* Boards of Canada - Music Has The Right to Children
 * Aphex Twin
 * Four Tet - Rounds
 * Gas - Pop
