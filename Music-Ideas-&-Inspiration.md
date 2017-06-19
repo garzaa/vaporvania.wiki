@@ -1,5 +1,5 @@
 * 2814 - Birth of a New Day (vaporwave, ambient, city at nighttime; probably in slumworld)
-* Flying Lotus - Cosmogramma, You're Dead (electronic, hip hop, acid jazz; probably some seedy part in slumworld)
+* Flying Lotus - Cosmogramma, You're Dead (electronic, hip hop, acid jazz; slumworld)
 * William Basinski - Watermusic II (ambient, space-y)
 * The Telescopes - Third Wave (electronic, trip hop, post rock, gritty, probably the lower levels)
 * Deru - 1979 (ambient electronic; the darker levels)
@@ -10,7 +10,7 @@
 * NxxxxxS - Synthetic Corporation (vaporwave, ambient, trap, airy)
 * Kodak Cameo - Riviera (vaporwave/future funk, glitzy; definitely in one of the upper levels)
 * The Depreciation Guild - In Her Gentle Jaws (chiptune, shoegaze; one of the upper levels)
-* Oneohtrix Point Never - Replica, R Plus Seven (electronic, ambient, vaporwave-y, hollow, computer-y; probably one of the upper levels)
+* OPN - Replica, R Plus Seven (electronic, vaporwave-y, hollow, computer-y; one of the upper levels)
 * Blank Banshee - MEGA (vaporwave, computer-y; probably one of the upper levels)
 * Hotline Miami OST (synthwave, VG, gritty; probably slumworld)
 * Boards of Canada - Music Has The Right to Children (electronic, ambient)
@@ -19,10 +19,10 @@
 * S Olbricht - For Perfect Beings (IDM, electronic, ambient)
 * Four Tet - Rounds (electronic, a bit folk-y)
 * Gas - Pop (ambient)
-* Forest Swords - Dagger Paths (electronic, trip hop, tribal sounding; probably one of the lower levels)
+* Forest Swords - Dagger Paths (electronic, trip hop, tribal; one of the lower levels)
 * Laurel Halo - Quarantine (ambient, electronic, space-y)
 * Dave Bixby - Ode to Quetzalcoatl (psych folk, dark, depressing; some folk singer in the lower levels)
 * Have a Nice Life - Deathconsciousness (post-punk, shoegaze-y, post-rock, dark, distant; lower levels)
 * Clarence Clarity - No Now (experimental pop, electronic, funk, bright and loud; one of the upper levels)
-* Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
+* Modern classical & electronic versions, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
 * Toby Fox - Undertale OST (use of leitmotifs)
