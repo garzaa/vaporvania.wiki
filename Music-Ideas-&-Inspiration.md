@@ -18,7 +18,7 @@
 * S Olbricht - For Perfect Beings (IDM, electronic, ambient)
 * Four Tet - Rounds (electronic, a bit folk-y)
 * Gas - Pop (ambient)
-* The Caretaker - Everywhere at the End of the World (ambient, nostalgic)
+* The Caretaker - An empty bliss beyond..., Everywhere at the End... (ambient, nostalgic)
 * Forest Swords - Dagger Paths (electronic, trip hop, tribal sounding)
 * Laurel Halo - Quarantine (ambient, electronic, space-y)
 * Dave Bixby - Ode to Quetzalcoatl (psych folk, dark, depressing)
