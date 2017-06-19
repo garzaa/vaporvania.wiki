@@ -4,20 +4,20 @@
 * William Basinski - Watermusic II
 * The Telescopes - Third Wave
 * Deru - 1979
+* Disasterpeace - Hyper Light Drifter OST
 * MONKEY_sequence.19 - Substantial 12 Monkeys
 * NxxxxxS - Synthetic Corporation
 * Kodak Cameo - Riviera
+* The Depreciation Guild - In Her Gentle Jaws
 * Oneohtrix Point Never - Replica, R Plus Seven
 other ambient/trance artists
-* Tim Hecker
-* Andy Stott
 * Blank Banshee - MEGA
 * Boards of Canada - Music Has The Right to Children
-* Aphex Twin
+* Aphex Twin - Ambient Works
 * Four Tet - Rounds
 * Gas - Pop
-* Forest Swords
-* Laurel Halo
+* Forest Swords - Dagger Paths
+* Laurel Halo - Quarantine
 * Dave Bixby - Ode to Quetzalcoatl
 * Have a Nice Life - Deathconsciousness
 * Clarence Clarity - No Now
