@@ -20,3 +20,4 @@ Trash City Outskirts
 - Stalactites
 - Massive, rusting foundations
 - Dripping water and puddles
+- small campfires
