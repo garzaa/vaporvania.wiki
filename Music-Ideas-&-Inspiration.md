@@ -1,4 +1,3 @@
-(possible ways of organizing: genre, atmosphere, area in the game)
 * 2814 - Birth of a New Day (vaporwave, ambient, city at nighttime)
 * Flying Lotus - Cosmogramma, You're Dead (electronic, hip hop, acid jazz)
 * William Basinski - Watermusic II (ambient, space-y)
@@ -26,4 +25,4 @@
 * Have a Nice Life - Deathconsciousness (post-punk, shoegaze-y, post-rock, dark, distant)
 * Clarence Clarity - No Now (experimental pop, bright and loud)
 * Modern classical & electronic manipulations thereof, e.g. Vaughan Williams, Shostakovich (https://musescore.com/user/19430/scores/215581), Reich, Schnittke
-* Leitmotifs? (a la Undertale)
+* Toby Fox - Undertale OST (use of leitmotifs)
