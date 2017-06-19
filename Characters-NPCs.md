@@ -2,7 +2,7 @@ New Trash City:
 * Gadgeteer best friend
 * Shopkeeper
 * Village elder
-* Drug dealers
+* Various residents
 
 
 Trash City Outskirts:
