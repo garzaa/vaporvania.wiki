@@ -1,3 +1,5 @@
+* Hiroshi Yoshimura - Music for Nine Postcards (Vapor City or Paradise)
+* Bop - Clear Your Mind (Vapor City)
 * 2814 - Birth of a New Day (vaporwave, ambient, city at nighttime; probably in slumworld)
 * Flying Lotus - Cosmogramma, You're Dead (electronic, hip hop, acid jazz; slumworld)
 * William Basinski - Watermusic II (ambient, space-y)
