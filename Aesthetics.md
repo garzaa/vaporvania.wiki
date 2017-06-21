@@ -1,9 +1,9 @@
-Small, pixelated characters
-Square tile-based levels
-Dialogue panels with more detailed portraits
-Parallax background scrolling, because I can reuse the code from Morrow Peak
+* Small, pixelated characters
+* Square tile-based levels
+* Dialogue panels with more detailed portraits
+* Parallax background scrolling, because I can reuse the code from Morrow Peak
 
-Trashworld: outskirts are dark, mossy, cavernous, primitive, bioluminescent; small human outpost is tribal, wooden, firelit
-Slumland: gritty, acidic, rust and neon, black, brown, red
-Vapor City: ironic-corporate brand vaporwave; pastel colors, malls, ads, cultivated greenery, water, text in east asian languages, anime, neon, concrete, glass, blue and pink
-Paradise: combination of peak (Apollonian) vaporwave and (Bacchanalian) decadence; trashed Classical architecture, digital artifacts, 
+* Trashworld: outskirts are dark, mossy, cavernous, primitive, bioluminescent; small human outpost is tribal, wooden, firelit
+* Slumland: gritty, acidic, rust and neon, black, brown, red
+* Vapor City: ironic-corporate brand vaporwave; pastel colors, malls, ads, cultivated greenery, water, text in east asian languages, anime, neon, concrete, glass, blue and pink
+* Paradise: combination of peak (Apollonian) vaporwave and (Bacchanalian) decadence; trashed Classical architecture, digital artifacts, 
