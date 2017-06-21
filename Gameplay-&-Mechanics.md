@@ -1,5 +1,5 @@
 Jump  
-Melee attack, and ranged attack  
+Melee attack and ranged attack (both with sword?)
 Smaller enemies with predictable patterns
 Combining inputs with minimal buttons (like attack+dash is a special attack, attack+jump is something else) into combos that aren’t immediately obvious  
 Some unlockable moves/abilities could include:
@@ -9,6 +9,6 @@ Some unlockable moves/abilities could include:
 * Parry (spot dodge+attack)
 
 Enemies  
-* Robotic probes sent down to check on you
+* Robotic probes
 * Various mutants, biotech gone wrong
 * Larger bosses/guardians of certain areas, e.g. Cyborg minotaur
