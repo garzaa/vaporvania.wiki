@@ -1,3 +1,3 @@
 Welcome to the vaporvania wiki!
 
-help! this page keeps reappearing (´・ω・｀)
+help! this page keeps reappearing (´･ω･`)
