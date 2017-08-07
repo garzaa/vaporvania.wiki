@@ -1,3 +1,3 @@
-The protagonist wakes up in a puddle in a dark, desolate wasteland. [Trashworld](https://github.com/adriangarza/vaporvania/wiki/TrashWorld). They walk through a tutorial area, fighting a few monsters, learning the basics of movement, until they reach the Outpost, where they are welcomed in.
+The protagonist wakes up in a puddle (or maybe falling, and they grab the sword in midair) in a dark, desolate wasteland. [Trashworld](https://github.com/adriangarza/vaporvania/wiki/TrashWorld). They walk through a tutorial area, fighting a few monsters, learning the basics of movement, until they reach the Outpost, where they are welcomed in.
 
 Their future friend mentions having seen them fall out of the sky. After some exposition, they're released and allowed to roam the Outpost (maybe picking up a movement ability) and eventually start progressing through Trashworld.
