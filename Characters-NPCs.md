@@ -13,6 +13,8 @@
 ### Bosses
 * Skeleton who drinks milk before the fight
 * Cyborg minotaur
+* Lady of the Sludge Lake
+* Abandoned hologram dancer
 
 ### Slumland
 * Bartender
