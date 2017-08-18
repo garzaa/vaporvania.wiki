@@ -1,4 +1,6 @@
-The second lowest level in the City. Is less tribal & surreal than TrashWorld, but still has some odd, vaguely magical elements
+The second lowest level in the City. Is less tribal & surreal than TrashWorld, but still has some odd, vaguely magical elements.
+
+One area is an abandoned carnival, with clown-based enemies like a hopping punching bag-thing that always stands upright, and a clown that sneaks towards you with exaggerated steps when your back is turned. If it catches you, it's instadeath (or a ton of damage).
 
 Includes an abandoned transportation system (guarded by the Cyborg Minotaur) converging to the abandoned shopping mall, the final level in the area with the final boss.
 
