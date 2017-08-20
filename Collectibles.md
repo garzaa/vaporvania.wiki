@@ -1,2 +1,3 @@
 - Health
-- Money?
+- Money (to spend on health and upgrades, and possibly charms)
+- Charms?
