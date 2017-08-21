@@ -8,4 +8,4 @@ Possible areas:
 - Actual mall
 - Distillery
 - Pier/docks
-- Beach
+- Sidewalk level
