@@ -3,8 +3,9 @@ Ironic-corporate vaporwave aesthetics.
 
 Possible areas:
 - Sky lounge
-- Street level
+- Storm drain
 - Hotel
 - Actual mall
 - Distillery
-- Park
+- Pier/docks
+- Beach
